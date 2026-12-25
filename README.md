@@ -348,3 +348,7 @@ immediately and is remembered.
 **Version 0.1** — first public release: portable single-exe gateway,
 provider/key pooling, aggregated model list, automatic failover with
 notifications and cooldowns, dashboard with test chat, and 11 UI languages.
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
