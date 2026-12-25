@@ -1,0 +1,8 @@
+# Local configuration — contains your API keys. Never commit this file.
+config.json
+
+# Local build artifacts
+*.log
+gateway-linux
+.DS_Store
+Thumbs.db
